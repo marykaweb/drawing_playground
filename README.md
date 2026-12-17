@@ -1,5 +1,7 @@
 # Выдыхай by Mari4try + Drawing Playground
 
+**Live demo:** [marykaweb.github.io/drawing_playground](https://marykaweb.github.io/drawing_playground/)
+
 Рабочий автономный сайт теперь разделён на две части:
 
 - `index.html` — новая главная «Выдыхай by Mari4try» про короткие творческие паузы, мини-уроки и будущий набор.
