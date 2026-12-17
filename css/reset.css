@@ -1,0 +1,1 @@
+*,*::before,*::after{box-sizing:border-box}body,h1,h2,h3,p{margin:0}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit}img,svg{max-width:100%;display:block}button{color:inherit}button:disabled{cursor:default} [hidden]{display:none!important}

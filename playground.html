@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drawing Playground by Mari4try — генератор идей</title>
+  <meta name="description" content="Бесплатный генератор идей для рисования: арт-рулетка, случайные слова, челленджи и творческие игры для скетчбука.">
+  <meta property="og:title" content="Mari4try Art Games — игры для художников">
+  <meta property="og:description" content="Не знаешь, что нарисовать? Давай сыграем. Шесть творческих игр для твоего скетчбука.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <!-- Set an absolute og:image URL here once the real production domain is known. -->
+  <meta property="og:image" content="assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Mari4try Art Games. Не знаешь, что нарисовать? Давай сыграем.">
+  <meta name="theme-color" content="#f5f4ef">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/playground.css">
+  <link rel="stylesheet" href="css/polish.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="data/prompts.js"></script>
+  <script defer src="data/playground.js"></script>
+  <script defer src="js/doodles.js"></script>
+  <script defer src="js/result-card.js"></script>
+  <script defer src="js/drawing.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/games/generators.js"></script>
+  <script defer src="js/games/sequences.js"></script>
+  <script defer src="js/games/timer.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#games">Перейти к играм</a>
+  <header class="header wrap">
+    <a class="brand" href="index.html" aria-label="Выдыхай by Mari4try — главная"><span class="brand-mark" aria-hidden="true">m<span>✳</span></span><span>Mari4try<small>PLAYGROUND</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation">☰</button>
+    <nav id="navigation" aria-label="Основная навигация"><a href="index.html">Выдыхай</a><a href="#games">Игры</a><a href="#daily">Челлендж дня</a><a href="#how">Как играть</a><a href="#about">О проекте</a></nav>
+    <button class="favorites-button" data-action="favorites" type="button"><span aria-hidden="true">♡</span> <span class="favorite-label">Избранное</span> <span id="favorite-count">0</span></button>
+  </header>
+  <a class="return-home wrap" href="index.html">← Вернуться на главную «Выдыхай»</a>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><svg class="hero-doodle" viewBox="0 0 180 70" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 35q25-40 50 0-25 35-50 0Z"/><circle cx="30" cy="34" r="8"/><path d="m84 6 4 17 17-2-14 10 7 17-14-11-13 10 5-17-12-10 17 2ZM117 52q40 15 47-28m-12 8 13-10 3 16"/></svg><div class="eyebrow"><span class="mini-star" aria-hidden="true">✳</span> БЕСПЛАТНЫЙ ГЕНЕРАТОР ИДЕЙ</div><h1 id="hero-title">Не знаешь,<br>что <span class="marked">нарисовать?</span></h1><p>Выбери игру. Получи случайное задание. Рисуй.<br>А если хочется мягкого маршрута — вернись к творческим паузам «Выдыхай».</p><div class="hero-actions"><a class="button primary" href="#games">Начать играть <span aria-hidden="true">↗</span></a><a class="button" href="index.html">К паузам «Выдыхай»</a></div><span class="hero-note">Бумага, карандаш — и ты в игре.</span></div>
+      <div class="hero-art" aria-hidden="true"><span class="art-star">✳</span><div class="idea-sheet"><div class="sheet-top">СКЕТЧБУК ИДЕЙ <span>№ 001</span></div><div class="art-symbol">?</div><div class="sheet-bottom">А что, если<br><strong>просто начать?</strong><span>↗</span></div></div><span class="art-label">Идеально — не обязательно.</span><span class="small-spark">✧</span></div>
+    </section>
+    <section id="games" class="games-section wrap" aria-labelledby="games-title"><div class="section-heading"><div><div class="eyebrow">ВЫБЕРИ СВОЙ СПОСОБ НАЧАТЬ</div><h2 id="games-title">Сегодня играем в…</h2></div><span class="section-aside">6 игр · бесконечно много идей</span></div><div id="game-grid" class="game-grid"></div></section>
+    <section id="daily" class="daily wrap" aria-labelledby="daily-title"><div class="daily-symbol" aria-hidden="true">✷</div><div class="daily-content"><div class="eyebrow" id="daily-date"></div><h2 id="daily-title">Челлендж дня</h2><p class="daily-prompt" id="daily-prompt"></p><div class="daily-actions"><button class="button dark" data-action="daily-complete">Я нарисовал(а) <span aria-hidden="true">✓</span></button><button class="icon-button" data-action="daily-save" aria-label="Сохранить челлендж дня">♡</button><button class="icon-button" data-action="daily-share" aria-label="Поделиться челленджем дня">↗</button></div></div><button class="text-link daily-photo" data-action="daily-photo">Добавить фото ↗</button><div class="daily-note">Одна идея на всех.<br>Твой взгляд — единственный.<span>Задание изменится завтра</span></div></section>
+    <section class="stats wrap" aria-labelledby="stats-title"><div><div class="eyebrow">КАЖДЫЙ РИСУНОК — УЖЕ ШАГ</div><h2 id="stats-title">Твоя творческая статистика</h2></div><div class="stat"><strong id="stat-games">0</strong><span>игр сыграно</span></div><div class="stat"><strong id="stat-saved">0</strong><span>заданий сохранено</span></div><div class="stat"><strong id="stat-drawings">0</strong><span>✏️ выполнено рисунков</span></div><div class="stat"><strong id="stat-daily">0</strong><span>челленджей выполнено</span></div></section>
+    <section id="how" class="how wrap" aria-labelledby="how-title"><div class="section-heading"><h2 id="how-title">Меньше думай. Больше рисуй.</h2><span class="section-aside">Здесь нет правильного результата.</span></div><div class="how-grid"><article><span>01 /</span><h3>Выбери игру</h3><p>Случайная идея, странное существо или гонка со временем — под настроение.</p></article><article><span>02 /</span><h3>Доверься случаю</h3><p>Получи задание. Слишком странное? Отлично. Самые интересные рисунки начинаются так.</p></article><article><span>03 /</span><h3>Оставь след на бумаге</h3><p>Возьми то, чем любишь рисовать. Здесь важен процесс, а не идеальный скетч.</p></article></div></section>
+    <section id="about" class="about wrap"><span class="about-mark" aria-hidden="true">m✳</span><div><div class="eyebrow">ПРИВЕТ, ЭТО MARI4TRY</div><h2>Место, где можно<br>рисовать как хочется.</h2><p>Mari4try Art Games появился из простой проблемы: иногда хочется рисовать, но совершенно непонятно что. Здесь не нужно ждать вдохновения — выбирай игру, получай странное задание и начинай.</p><div class="author"><div id="author-avatar" aria-label="Аватар автора">m✳</div><div><div class="eyebrow">КТО ЭТО ПРИДУМАЛ?</div><h3>Привет! Я <span id="author-name"></span>.</h3><p>Я сама учусь рисовать и регулярно задаю себе вопрос: <strong>«А что вообще рисовать?»</strong> Здесь я собираю идеи, которые помогают начать.</p></div></div><a id="club-link" class="text-link" hidden>Присоединиться к Mari4try Club →</a><span id="club-placeholder" hidden></span></div></section>
+  </main>
+  <footer class="footer wrap"><span>Drawing Playground by Mari4try © <span id="year"></span></span><span>Рисуй странное.</span><a href="index.html">Выдыхай</a><a id="footer-club" hidden>Mari4try Club ↗</a><a href="#about">О проекте</a></footer>
+  <dialog id="game-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><span id="dialog-label" class="eyebrow">ТВОЯ ТВОРЧЕСКАЯ ПАУЗА</span><button class="icon-button close" data-action="close" aria-label="Закрыть окно">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Для игр необходимо включить JavaScript в настройках браузера.</p></noscript>
+</body>
+</html>

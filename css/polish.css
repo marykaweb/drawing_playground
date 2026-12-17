@@ -1,0 +1,11 @@
+/* V3: scoped finishing touches. Hero and game catalogue retain their layout. */
+.drawing-card{scroll-margin-top:76px}
+dialog :is(button,a,input,textarea){scroll-margin-block:82px 24px}
+.visually-hidden,#drawing-file.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.upload-intro{margin:22px 0 16px}.upload-intro h3{font-size:22px;letter-spacing:-.6px;margin-bottom:7px}.upload-intro p{font-size:14px;color:var(--muted);max-width:400px}
+.upload-control{position:relative;padding:25px 18px;background:#faf8f1;border:1px dashed #999780;border-radius:7px;text-align:center}.upload-label{background:#e5ebd9;cursor:pointer;border-color:#83936d;gap:8px}.upload-control small{display:block;font-size:11px;color:var(--muted);margin-top:12px}.upload-control:focus-within .upload-label{outline:3px solid #7544b5;outline-offset:4px}.photo-status{font-size:13px;margin:14px 0;color:#434a36}
+.drawing-card{padding:0;border:0;background:transparent;max-width:432px;aspect-ratio:4/5;box-shadow:4px 5px 0 #d8d1bd}.drawing-card img{width:100%;height:100%;max-height:none;aspect-ratio:4/5;object-fit:cover;border:1px solid #c5bdac}.result-actions{display:flex;flex-wrap:wrap;gap:10px;max-width:432px;margin:20px auto 0}.result-actions .button{flex:1;gap:8px;font-size:13px;min-width:150px}.result-actions .dark{flex:1.4}.photo-actions{max-width:432px;margin:10px auto 0}.photo-actions button{border-color:var(--line);color:var(--muted)}
+.dialog-header{position:sticky;top:-28px;background:#f2f0e8;z-index:3;padding-block:8px;margin-top:-8px}.dialog-header .close{background:#f2f0e8}.author p{margin-bottom:0}.time-finished{animation:time-done .25s ease-out}@keyframes time-done{from{box-shadow:0 0 0 4px #f2df84}to{box-shadow:4px 5px 0 #dedbd0}}
+#toast{max-width:min(460px,calc(100% - 32px));bottom:16px;line-height:1.4}
+@media(max-width:560px){.upload-intro h3{font-size:21px}.upload-control{padding:20px 12px}.result-actions .button{flex-basis:100%;min-height:48px}.dialog-header{top:-20px}.drawing-card{width:100%}.photo-actions button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.time-finished{animation:none}}
